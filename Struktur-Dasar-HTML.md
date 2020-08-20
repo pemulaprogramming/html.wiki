@@ -18,6 +18,8 @@ Contoh elemen yang ada pada head:
 * `<meta>`
 * `<script>`
 
+***
+
 **Elemen `<body>`<br>**
 Semua konten yang terdapat pada elemen ini akan ditampilkan pada halaman website. Jadi, elemen ini digunakan untuk menampung seluruh konten atau elemen yang ditampilkan ke dalam browserb kalian. Mari kita coba tulis kode seperti gambar pada struktur HTML diatas, simpan dalam format HTML dan jalankan pada browser, hasilnya akan seperti berikut:<br>
 ![Browser Struktur HTML](https://github.com/pemulaprogramming/html/raw/master/img/browser-struktur-html.png)
